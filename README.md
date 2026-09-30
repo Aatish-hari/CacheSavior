@@ -1,4 +1,4 @@
-# Multithreaded HTTP Proxy Server with Caching
+# Multithreaded HTTP Proxy Server with Caching/
 
 A lightweight forward proxy server written in C, built with raw POSIX sockets, `pthread`-based concurrency, and an in-memory LFU-style cache for repeated requests.
 
