@@ -9,6 +9,7 @@ This project implements a **forward HTTP proxy**: a server that sits between a c
 When a client is configured to use this proxy, requests flow like this:
 
 
+```mermaid
 flowchart TD
     A(["Client<br/>Browser or curl"]) --> B["main()<br/>Accept connection and create thread"]
     B --> C["thread_func()<br/>Receive HTTP request"]
@@ -30,9 +31,10 @@ flowchart TD
 
     classDef endpoint fill:#EEEDFE,stroke:#534AB7,color:#26215C
     classDef cache fill:#E1F5EE,stroke:#0F6E56,color:#04342C
+
     class A,I,K endpoint
     class D,E,J cache
-
+```
 
 ## Features
 
